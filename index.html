@@ -8,7 +8,11 @@
 <title>Silver Pharma — Elevate Your Everyday</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<<<<<<< HEAD
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Michroma&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+=======
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+>>>>>>> 6992e57d9bff8c7c65afbcecf303ddc5ed47bb84
 <style>
 :root{--iv:#f4f2ec;--cr:#ebe6db;--be:#d9d1c0;--sv:#b9b9b4;--ch:#23221f;--mu:#6b6a64;--wh:#fff;--ease:cubic-bezier(.2,.7,.2,1)}
 *{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth;scroll-padding-top:80px}
@@ -97,7 +101,10 @@ h1,h2,h3{font-family:'Playfair Display',serif;font-weight:500;line-height:1.1}em
 /* checkout */
 .co-box{grid-template-columns:1fr 1fr;width:min(880px,100%)}.co-box form,.co-sum{padding:36px 30px;display:flex;flex-direction:column;gap:12px}.co-sum{background:var(--cr)}.co-box h2{font-size:1.6rem;margin-bottom:4px}
 .co-box label{font-size:.74rem;letter-spacing:.06em;font-weight:600;display:flex;flex-direction:column;gap:5px}.co-box input,.co-box textarea{padding:12px 14px;border:1px solid var(--be);border-radius:10px;background:var(--wh)}.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+<<<<<<< HEAD
 .pay-opts{display:flex;flex-direction:column;gap:10px;margin-top:4px}.pay-opt{flex-direction:row!important;align-items:flex-start;gap:12px!important;padding:14px;border:1px solid var(--be);border-radius:12px;background:var(--wh);cursor:pointer;letter-spacing:0!important;transition:.25s}.pay-opt:has(input:checked){border-color:var(--ch);box-shadow:0 0 0 1px var(--ch)}.pay-opt input{margin-top:3px;accent-color:var(--ch);padding:0!important;width:auto}.pay-opt b{font-size:.9rem;display:block}.pay-opt small{font-weight:400;color:var(--mu);font-size:.76rem;letter-spacing:0;display:block;margin-top:2px}.pay-title{font-size:.74rem;letter-spacing:.06em;font-weight:600;margin-top:6px}
+=======
+>>>>>>> 6992e57d9bff8c7c65afbcecf303ddc5ed47bb84
 .co-note{font-size:.76rem;color:var(--mu)}.msg{padding:14px;border-radius:10px;background:var(--wh);font-size:.88rem}
 .toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,80px);background:var(--ch);color:var(--iv);padding:12px 22px;border-radius:30px;font-size:.85rem;z-index:200;transition:.4s var(--ease);opacity:0}.toast.show{transform:translate(-50%,0);opacity:1}
 @media(max-width:980px){.product-grid{grid-template-columns:repeat(2,1fr)}.hero{grid-template-columns:1fr;min-height:0}.approach-section,.footer-main{grid-template-columns:1fr 1fr}.approach-section{grid-template-columns:1fr}.values-grid{grid-template-columns:1fr}
@@ -105,10 +112,39 @@ h1,h2,h3{font-family:'Playfair Display',serif;font-weight:500;line-height:1.1}em
 @media(max-width:760px){.modal-box,.co-box{grid-template-columns:1fr}.modal{padding:0;align-items:end}.modal-box{border-radius:22px 22px 0 0;max-height:94vh}.details{padding:26px 22px}.category-grid{grid-template-columns:1fr}.section{padding:60px 5vw}.footer-main{grid-template-columns:1fr}.stage.zoom img{transform:scale(1.8)}}
 @media(max-width:520px){.product-grid{grid-template-columns:1fr 1fr;gap:12px}.product-meta{padding:14px 12px}.product-meta h3{font-size:1.05rem}.product-subtitle{display:none}.card-actions{flex-direction:column}.two{grid-template-columns:1fr}.hero-bottom{display:none}.shop-tools select{flex:1 1 45%}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+<<<<<<< HEAD
 .brand-logo{height:46px;width:auto;display:block;mix-blend-mode:multiply}.site-footer .brand-logo{height:56px}
 .category-image{aspect-ratio:16/9!important}.category-image img{width:100%;height:100%;object-fit:contain;display:block}
 .approach-image{padding:0;overflow:hidden;min-height:0;background:#2a2622}.approach-photo{width:100%;height:auto;display:block}
 
+=======
+.brand-logo{height:46px;width:auto;display:block}.site-footer .brand-logo{height:56px}
+.category-image{aspect-ratio:16/9!important}.category-image img{width:100%;height:100%;object-fit:contain;display:block}
+.approach-image{padding:0;overflow:hidden;min-height:0;background:#2a2622}.approach-photo{width:100%;height:auto;display:block}
+
+/* ===== HERO VIDEO (looks like a living animation, no player UI) ===== */
+.hero-video{display:flex;align-items:center;min-height:min(86vh,800px);padding:7vw 5vw 6vw;isolation:isolate;overflow:hidden;background:var(--iv)}
+.hero-media{position:absolute;inset:0;z-index:-1;overflow:hidden;pointer-events:none;background:var(--cr)}
+.hero-media video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:68% center;transform-origin:70% 60%;animation:heroDrift 22s ease-in-out infinite alternate;filter:saturate(1.06) contrast(1.02)}
+@keyframes heroDrift{from{transform:scale(1.02)}to{transform:scale(1.10) translate3d(-1.2%,-.8%,0)}}
+.hero-veil{position:absolute;inset:0;background:linear-gradient(90deg,rgba(244,242,236,.96) 0%,rgba(244,242,236,.86) 28%,rgba(244,242,236,.38) 55%,rgba(244,242,236,0) 80%),linear-gradient(180deg,rgba(244,242,236,.35) 0%,rgba(244,242,236,0) 22%,rgba(244,242,236,0) 72%,var(--iv) 100%)}
+.hero-glow{position:absolute;inset:-20%;background:radial-gradient(circle at 78% 38%,rgba(255,236,190,.40),transparent 42%);mix-blend-mode:soft-light;animation:glowPulse 7s ease-in-out infinite alternate}
+@keyframes glowPulse{from{opacity:.55;transform:translateX(0)}to{opacity:1;transform:translateX(-3%)}}
+.hero-dust{position:absolute;inset:0;overflow:hidden}
+.hero-dust i{position:absolute;bottom:-12px;width:var(--s);height:var(--s);border-radius:50%;background:radial-gradient(circle,#fff,rgba(255,244,214,.0) 70%);opacity:0;animation:dust var(--d) linear var(--l) infinite}
+@keyframes dust{0%{transform:translate3d(0,0,0);opacity:0}12%{opacity:.9}85%{opacity:.5}100%{transform:translate3d(var(--x),-92vh,0);opacity:0}}
+.hero-video .hero-copy{position:relative;z-index:2;max-width:560px}
+.hero-video h1{text-shadow:0 1px 24px rgba(244,242,236,.6)}
+.hero-video .hero-description{color:#55544e}
+.hero-video .hero-copy>*{opacity:0;transform:translateY(22px);animation:rise .9s var(--ease) forwards}
+.hero-video .hero-copy>*:nth-child(1){animation-delay:.1s}.hero-video .hero-copy>*:nth-child(2){animation-delay:.25s}.hero-video .hero-copy>*:nth-child(3){animation-delay:.4s}.hero-video .hero-copy>*:nth-child(4){animation-delay:.55s}.hero-video .hero-copy>*:nth-child(5){animation-delay:.7s}
+@keyframes rise{to{opacity:1;transform:none}}
+.hero-video .hero-tag{position:absolute;right:5vw;bottom:34px;z-index:2;display:flex;gap:10px;align-items:center;font-size:.62rem;letter-spacing:.18em;color:var(--ch);opacity:.75}
+.hero-video .hero-tag b{width:7px;height:7px;border-radius:50%;background:#2f9e5a;animation:blink 1.8s ease-in-out infinite}
+@keyframes blink{50%{opacity:.25}}
+@media(max-width:980px){.hero-video{min-height:78vh;align-items:flex-end;padding:90px 6vw 60px}.hero-media video{object-position:62% center}.hero-veil{background:linear-gradient(180deg,rgba(244,242,236,.15) 0%,rgba(244,242,236,.55) 38%,rgba(244,242,236,.94) 72%,var(--iv) 100%)}.hero-video .hero-tag{display:none}}
+@media(prefers-reduced-motion:reduce){.hero-media video,.hero-glow,.hero-dust i{animation:none}.hero-video .hero-copy>*{opacity:1;transform:none;animation:none}}
+>>>>>>> 6992e57d9bff8c7c65afbcecf303ddc5ed47bb84
 
 /* ===== WHATSAPP ===== */
 .contact-actions{display:flex;align-items:center;gap:14px;flex-wrap:wrap;position:relative;z-index:1}
@@ -130,12 +166,15 @@ h1,h2,h3{font-family:'Playfair Display',serif;font-weight:500;line-height:1.1}em
 .wa-topics button{padding:8px 14px;border:1px solid var(--be);border-radius:30px;font-size:.8rem;background:var(--wh);transition:.25s}.wa-topics button:hover{background:var(--ch);color:var(--iv);border-color:var(--ch)}
 .wa-link{display:inline-flex;align-items:center;gap:8px}.wa-link svg{width:16px;height:16px;fill:#25D366}
 @media(max-width:520px){.wa-box{padding:30px 20px 22px}}
+<<<<<<< HEAD
 
 /* ===== MOKOTO TAGLINE ===== */
 /* Put your licensed Mokoto font file in the "fonts" folder as Mokoto.woff2 / Mokoto.woff / Mokoto.ttf / Mokoto.otf */
 @font-face{font-family:'Mokoto';src:url('fonts/Mokoto.woff2') format('woff2'),url('fonts/Mokoto.woff') format('woff'),url('fonts/Mokoto.ttf') format('truetype'),url('fonts/Mokoto.otf') format('opentype');font-weight:400 900;font-style:normal;font-display:swap}
 h2.mokoto{font-family:'Mokoto','Michroma','Orbitron',sans-serif;font-weight:400;font-size:clamp(1.35rem,2.8vw,2.3rem);line-height:1.3;letter-spacing:.04em;text-transform:uppercase}
 h2.mokoto em{font-style:normal;color:var(--mu)}
+=======
+>>>>>>> 6992e57d9bff8c7c65afbcecf303ddc5ed47bb84
 </style>
 </head>
 <body>
@@ -151,8 +190,30 @@ h2.mokoto em{font-style:normal;color:var(--mu)}
 </header>
 
 <main>
+<<<<<<< HEAD
 <section class="section" id="categories">
   <div class="section-heading"><div><p class="eyebrow">EXPLORE SILVER PHARMA</p><h2 class="mokoto">Innovating Health, <em>Empowering lives.</em></h2></div><p class="section-side-copy">A considered collection for your everyday nutrition routine.</p></div>
+=======
+<section class="hero hero-video">
+  <div class="hero-media" aria-hidden="true">
+    <video id="heroVideo" autoplay muted loop playsinline preload="auto" disablepictureinpicture disableremoteplayback controlslist="nodownload noplaybackrate nofullscreen" tabindex="-1" poster="video/hero-poster.jpg"><source src="video/hero-loop.mp4" type="video/mp4"></video>
+    <div class="hero-veil"></div><div class="hero-glow"></div><div class="hero-dust" id="dust"></div>
+  </div>
+  <div class="hero-copy">
+    <p class="eyebrow"><span></span>A MORE CONSIDERED APPROACH TO WELLNESS</p>
+    <h1>Make room for<br><em>better</em> every day.</h1>
+    <p class="hero-description">Thoughtfully selected herbal supplements for the everyday routines that help you feel your best.</p>
+    <div class="hero-buttons"><a class="button button-dark" href="#shop">SHOP NOW <span>↗</span></a><a class="text-link" href="#our-approach">Our approach →</a></div>
+    <div class="hero-note"><span class="note-line"></span><span>EVERYDAY WELLNESS, MADE THOUGHTFUL</span></div>
+  </div>
+  <div class="hero-tag" aria-hidden="true"><b></b><span>THE SILVER PHARMA RANGE</span></div>
+</section>
+
+<section class="intro-strip"><p>GOOD HABITS ARE BUILT <em>ONE DAY AT A TIME.</em></p><span>✳</span><p>MAKE YOUR DAILY ROUTINE <em>COUNT.</em></p></section>
+
+<section class="section" id="categories">
+  <div class="section-heading"><div><p class="eyebrow">EXPLORE SILVER PHARMA</p><h2>Wellness, <em>in focus.</em></h2></div><p class="section-side-copy">A considered collection for your everyday nutrition routine.</p></div>
+>>>>>>> 6992e57d9bff8c7c65afbcecf303ddc5ed47bb84
   <div class="category-grid">
     <button class="category-card" data-cat="Herbal Supplements"><div class="category-image"><img src="images/herbal-supplements.jpg" alt="Silver Pharma herbal supplement capsules"></div><div class="category-info"><div><span class="eyebrow">THE DAILY ESSENTIAL</span><h3>Herbal Supplements</h3></div><span class="round-arrow">↗</span></div></button>
     <button class="category-card" data-cat="Relief Oil"><div class="category-image"><img src="images/relief-oil-cat.jpg" alt="Relief X Oil"></div><div class="category-info"><div><span class="eyebrow">THE EXTERNAL CARE EDIT</span><h3>Relief Oil</h3></div><span class="round-arrow">↗</span></div></button>
@@ -189,7 +250,11 @@ h2.mokoto em{font-style:normal;color:var(--mu)}
 
 <section class="contact-banner" id="contact">
   <div><p class="eyebrow">LET'S CONNECT</p><h2>Have a question?<br><em>We're listening.</em></h2></div>
+<<<<<<< HEAD
   <div class="contact-actions"><a class="button button-dark" href="mailto:support@silverpharma.in">GET IN TOUCH <span>↗</span></a><button class="wa-btn" type="button" id="waOpen" aria-label="Contact us on WhatsApp" aria-haspopup="dialog"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.04 3C8.86 3 3.03 8.82 3.03 16c0 2.29.6 4.52 1.74 6.49L3 29l6.68-1.75A12.97 12.97 0 0 0 16.04 29C23.22 29 29.05 23.18 29.05 16S23.22 3 16.04 3Zm0 23.8c-1.95 0-3.86-.52-5.53-1.51l-.4-.24-3.96 1.04 1.06-3.86-.26-.4A10.77 10.77 0 0 1 5.24 16c0-5.96 4.85-10.8 10.8-10.8 5.96 0 10.8 4.84 10.8 10.8 0 5.95-4.85 10.8-10.8 10.8Zm5.92-8.08c-.32-.16-1.92-.95-2.22-1.06-.3-.1-.52-.16-.73.17-.22.32-.84 1.05-1.03 1.27-.19.21-.38.24-.7.08-.33-.16-1.37-.5-2.6-1.6a9.77 9.77 0 0 1-1.8-2.24c-.19-.32-.02-.5.14-.66.15-.14.33-.38.49-.57.16-.19.22-.32.33-.54.1-.21.05-.4-.03-.56-.08-.16-.73-1.76-1-2.4-.26-.63-.53-.54-.73-.55h-.62c-.22 0-.57.08-.87.4-.3.33-1.14 1.12-1.14 2.72s1.17 3.16 1.33 3.38c.16.21 2.3 3.5 5.57 4.92.78.34 1.38.54 1.86.69.78.25 1.49.21 2.05.13.63-.09 1.92-.78 2.19-1.54.27-.76.27-1.4.19-1.54-.08-.13-.3-.21-.62-.37Z"/></svg></button></div><span class="contact-decoration">SP.</span>
+=======
+  <div class="contact-actions"><a class="button button-dark" href="mailto:hello@silverpharma.in">GET IN TOUCH <span>↗</span></a><button class="wa-btn" type="button" id="waOpen" aria-label="Contact us on WhatsApp" aria-haspopup="dialog"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.04 3C8.86 3 3.03 8.82 3.03 16c0 2.29.6 4.52 1.74 6.49L3 29l6.68-1.75A12.97 12.97 0 0 0 16.04 29C23.22 29 29.05 23.18 29.05 16S23.22 3 16.04 3Zm0 23.8c-1.95 0-3.86-.52-5.53-1.51l-.4-.24-3.96 1.04 1.06-3.86-.26-.4A10.77 10.77 0 0 1 5.24 16c0-5.96 4.85-10.8 10.8-10.8 5.96 0 10.8 4.84 10.8 10.8 0 5.95-4.85 10.8-10.8 10.8Zm5.92-8.08c-.32-.16-1.92-.95-2.22-1.06-.3-.1-.52-.16-.73.17-.22.32-.84 1.05-1.03 1.27-.19.21-.38.24-.7.08-.33-.16-1.37-.5-2.6-1.6a9.77 9.77 0 0 1-1.8-2.24c-.19-.32-.02-.5.14-.66.15-.14.33-.38.49-.57.16-.19.22-.32.33-.54.1-.21.05-.4-.03-.56-.08-.16-.73-1.76-1-2.4-.26-.63-.53-.54-.73-.55h-.62c-.22 0-.57.08-.87.4-.3.33-1.14 1.12-1.14 2.72s1.17 3.16 1.33 3.38c.16.21 2.3 3.5 5.57 4.92.78.34 1.38.54 1.86.69.78.25 1.49.21 2.05.13.63-.09 1.92-.78 2.19-1.54.27-.76.27-1.4.19-1.54-.08-.13-.3-.21-.62-.37Z"/></svg></button></div><span class="contact-decoration">SP.</span>
+>>>>>>> 6992e57d9bff8c7c65afbcecf303ddc5ed47bb84
 </section>
 </main>
 
@@ -198,7 +263,11 @@ h2.mokoto em{font-style:normal;color:var(--mu)}
     <a class="brand" href="#top"><img class="brand-logo" src="images/logo.png" alt="Silver Pharma"></a>
     <p>Thoughtful nutrition.<br>Everyday wellness.</p>
     <div class="footer-links"><a href="#shop">Shop</a><a href="#categories">Categories</a><a href="#about">Our story</a><a href="#contact">Contact</a></div>
+<<<<<<< HEAD
     <div class="footer-contact"><span>GET IN TOUCH</span><a href="mailto:support@silverpharma.in">support@silverpharma.in</a><a class="wa-link" href="#contact" data-wa-open><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.04 3C8.86 3 3.03 8.82 3.03 16c0 2.29.6 4.52 1.74 6.49L3 29l6.68-1.75A12.97 12.97 0 0 0 16.04 29C23.22 29 29.05 23.18 29.05 16S23.22 3 16.04 3Zm0 23.8c-1.95 0-3.86-.52-5.53-1.51l-.4-.24-3.96 1.04 1.06-3.86-.26-.4A10.77 10.77 0 0 1 5.24 16c0-5.96 4.85-10.8 10.8-10.8 5.96 0 10.8 4.84 10.8 10.8 0 5.95-4.85 10.8-10.8 10.8Zm5.92-8.08c-.32-.16-1.92-.95-2.22-1.06-.3-.1-.52-.16-.73.17-.22.32-.84 1.05-1.03 1.27-.19.21-.38.24-.7.08-.33-.16-1.37-.5-2.6-1.6a9.77 9.77 0 0 1-1.8-2.24c-.19-.32-.02-.5.14-.66.15-.14.33-.38.49-.57.16-.19.22-.32.33-.54.1-.21.05-.4-.03-.56-.08-.16-.73-1.76-1-2.4-.26-.63-.53-.54-.73-.55h-.62c-.22 0-.57.08-.87.4-.3.33-1.14 1.12-1.14 2.72s1.17 3.16 1.33 3.38c.16.21 2.3 3.5 5.57 4.92.78.34 1.38.54 1.86.69.78.25 1.49.21 2.05.13.63-.09 1.92-.78 2.19-1.54.27-.76.27-1.4.19-1.54-.08-.13-.3-.21-.62-.37Z"/></svg> Chat on WhatsApp</a></div>
+=======
+    <div class="footer-contact"><span>GET IN TOUCH</span><a href="mailto:hello@silverpharma.in">hello@silverpharma.in</a><a class="wa-link" href="#contact" data-wa-open><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.04 3C8.86 3 3.03 8.82 3.03 16c0 2.29.6 4.52 1.74 6.49L3 29l6.68-1.75A12.97 12.97 0 0 0 16.04 29C23.22 29 29.05 23.18 29.05 16S23.22 3 16.04 3Zm0 23.8c-1.95 0-3.86-.52-5.53-1.51l-.4-.24-3.96 1.04 1.06-3.86-.26-.4A10.77 10.77 0 0 1 5.24 16c0-5.96 4.85-10.8 10.8-10.8 5.96 0 10.8 4.84 10.8 10.8 0 5.95-4.85 10.8-10.8 10.8Zm5.92-8.08c-.32-.16-1.92-.95-2.22-1.06-.3-.1-.52-.16-.73.17-.22.32-.84 1.05-1.03 1.27-.19.21-.38.24-.7.08-.33-.16-1.37-.5-2.6-1.6a9.77 9.77 0 0 1-1.8-2.24c-.19-.32-.02-.5.14-.66.15-.14.33-.38.49-.57.16-.19.22-.32.33-.54.1-.21.05-.4-.03-.56-.08-.16-.73-1.76-1-2.4-.26-.63-.53-.54-.73-.55h-.62c-.22 0-.57.08-.87.4-.3.33-1.14 1.12-1.14 2.72s1.17 3.16 1.33 3.38c.16.21 2.3 3.5 5.57 4.92.78.34 1.38.54 1.86.69.78.25 1.49.21 2.05.13.63-.09 1.92-.78 2.19-1.54.27-.76.27-1.4.19-1.54-.08-.13-.3-.21-.62-.37Z"/></svg> Chat on WhatsApp</a><small>Replace with your official business email.</small></div>
+>>>>>>> 6992e57d9bff8c7c65afbcecf303ddc5ed47bb84
   </div>
   <div class="footer-bottom"><span>© <span id="year"></span> SILVER PHARMA. ALL RIGHTS RESERVED.</span><span>MADE FOR EVERYDAY WELLNESS.</span><a href="#top">BACK TO TOP ↑</a></div>
 </footer>
@@ -218,7 +287,11 @@ h2.mokoto em{font-style:normal;color:var(--mu)}
   <div class="wa-list">
     <button class="wa-opt main" type="button" data-wa-key="general"><span class="ic"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16.04 3C8.86 3 3.03 8.82 3.03 16c0 2.29.6 4.52 1.74 6.49L3 29l6.68-1.75A12.97 12.97 0 0 0 16.04 29C23.22 29 29.05 23.18 29.05 16S23.22 3 16.04 3Zm0 23.8c-1.95 0-3.86-.52-5.53-1.51l-.4-.24-3.96 1.04 1.06-3.86-.26-.4A10.77 10.77 0 0 1 5.24 16c0-5.96 4.85-10.8 10.8-10.8 5.96 0 10.8 4.84 10.8 10.8 0 5.95-4.85 10.8-10.8 10.8Zm5.92-8.08c-.32-.16-1.92-.95-2.22-1.06-.3-.1-.52-.16-.73.17-.22.32-.84 1.05-1.03 1.27-.19.21-.38.24-.7.08-.33-.16-1.37-.5-2.6-1.6a9.77 9.77 0 0 1-1.8-2.24c-.19-.32-.02-.5.14-.66.15-.14.33-.38.49-.57.16-.19.22-.32.33-.54.1-.21.05-.4-.03-.56-.08-.16-.73-1.76-1-2.4-.26-.63-.53-.54-.73-.55h-.62c-.22 0-.57.08-.87.4-.3.33-1.14 1.12-1.14 2.72s1.17 3.16 1.33 3.38c.16.21 2.3 3.5 5.57 4.92.78.34 1.38.54 1.86.69.78.25 1.49.21 2.05.13.63-.09 1.92-.78 2.19-1.54.27-.76.27-1.4.19-1.54-.08-.13-.3-.21-.62-.37Z"/></svg></span><span><strong>Chat on WhatsApp</strong><small>Fastest way to get a reply</small></span></button>
     <a class="wa-opt" id="waCall" href="#"><span class="ic"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg></span><span><strong>Call us</strong><small id="waCallTxt">Speak to our team</small></span></a>
+<<<<<<< HEAD
     <a class="wa-opt" href="mailto:support@silverpharma.in"><span class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><span><strong>Send an email</strong><small>support@silverpharma.in</small></span></a>
+=======
+    <a class="wa-opt" href="mailto:hello@silverpharma.in"><span class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><span><strong>Send an email</strong><small>hello@silverpharma.in</small></span></a>
+>>>>>>> 6992e57d9bff8c7c65afbcecf303ddc5ed47bb84
   </div>
   <div class="wa-topics"><span>WHAT DO YOU NEED?</span>
     <button type="button" data-wa-key="enquiry">Product enquiry</button>
@@ -247,12 +320,19 @@ h2.mokoto em{font-style:normal;color:var(--mu)}
    ===================================================================== */
 const CONFIG = {
   currency: "₹",
+<<<<<<< HEAD
   orderEmail: "support@silverpharma.in",   // order enquiries are sent here
   whatsapp: "919518747419",                          // WhatsApp number with country code, digits only. e.g. "919876543210"
   phone: "",                             // number shown for the "Call us" option, e.g. "+91 98765 43210"
   backendUrl: "",                        // URL of the payment server, e.g. "https://silverpharma.in" (or location.origin when the Node server hosts the site). Leave "" for demo / email-enquiry mode.
   codFee: 50,                            // extra charge (₹) for Cash on Delivery — must match COD_FEE in server/.env
   brandName: "Silver Pharma"
+=======
+  orderEmail: "hello@silverpharma.in",   // order enquiries are sent here
+  whatsapp: "919518747419",                          // WhatsApp number with country code, digits only. e.g. "919876543210"
+  phone: "",                             // number shown for the "Call us" option, e.g. "+91 98765 43210"
+  razorpayKey: ""                        // add key + backend later (see placeCheckout)
+>>>>>>> 6992e57d9bff8c7c65afbcecf303ddc5ed47bb84
 };
 const VIEWS = ["Front","Back","Label details","Lifestyle","Silver Pharma range"];
 const PRODUCTS = [
@@ -268,7 +348,11 @@ const PRODUCTS = [
   { id:4, name:"Shatavari", category:"Herbal Supplements", description:"Shatavari root powder and 20% Shatavarin IV extract capsules. 60 capsules, 500 mg.", price:320, originalPrice:null, images:["images/satavari-1.jpg","images/satavari-2.jpg","images/satavari-3.jpg","images/satavari-4.jpg","images/satavari-5.jpg"],
     features:["60 capsules, 500 mg per capsule","Take 1 capsule twice daily after meals with milk or water, or as directed by a physician","Health supplement / nutraceutical — not for medicinal use","Store in a cool, dry & dark place; keep out of reach of children"],
     ingredients:"Per capsule: Shatavari root powder (Asparagus racemosus) 250 mg; Shatavari extract (standardised to 20% Shatavarin IV) 250 mg; excipients q.s.", nutritionalInformation:"Not stated on the label — see the label photos in the gallery.", packSize:"60 capsules", stockStatus:"in" },
+<<<<<<< HEAD
   { id:5, name:"Triphala", category:"Herbal Supplements", description:"Classic three-fruit Triphala capsules (amalaki, haritaki, bibhitaki). 60 capsules, 480 mg.", price:360 /* CONFIRM: not visible on Triphala photos */, originalPrice:null, images:["images/triphala-1.jpg","images/triphala-2.jpg","images/triphala-3.jpg","images/triphala-4.jpg","images/triphala-5.jpg"],
+=======
+  { id:5, name:"Triphala", category:"Herbal Supplements", description:"Classic three-fruit Triphala capsules (amalaki, haritaki, bibhitaki). 60 capsules, 480 mg.", price:360 /* CONFIRM: not visible on Triphala photos */, originalPrice:null, images:["images/triphala-1.jpg","images/triphala-2.jpg","images/triphala-3.jpg","images/triphala-4.jpg"],
+>>>>>>> 6992e57d9bff8c7c65afbcecf303ddc5ed47bb84
     features:["60 capsules, 480 mg per capsule","Take 1 capsule twice daily after meals with water, or as directed by a physician","Health supplement / nutraceutical — not for medicinal use","Store in a cool, dry & dark place; keep out of reach of children"],
     ingredients:"Per capsule: Amalaki fruit powder (Phyllanthus emblica) 160 mg; Haritaki fruit powder (Terminalia chebula) 160 mg; Bibhitaki fruit powder (Terminalia bellirica) 160 mg; excipients q.s.", nutritionalInformation:"Not stated on the label — see the label photos in the gallery.", packSize:"60 capsules", stockStatus:"in" },
   { id:6, name:"Wheatgrass", category:"Herbal Supplements", description:"Wheatgrass powder and extract capsules. 60 capsules, 500 mg.", price:300, originalPrice:null, images:["images/wheatgrass-1.jpg","images/wheatgrass-2.jpg","images/wheatgrass-3.jpg","images/wheatgrass-4.jpg","images/wheatgrass-5.jpg"],
@@ -316,7 +400,11 @@ function renderChips() { $("#chips").innerHTML = ["", ...cats].map(c => `<button
 function renderGrid() {
   let l = PRODUCTS.filter(p => (!state.cat || p.category === state.cat) && p.name.toLowerCase().includes(state.q.trim().toLowerCase()));
   if (state.sort === "lh") l.sort((a, b) => a.price - b.price); if (state.sort === "hl") l.sort((a, b) => b.price - a.price); if (state.sort === "az") l.sort((a, b) => a.name.localeCompare(b.name));
+<<<<<<< HEAD
   $("#grid").innerHTML = l.length ? l.map(p => `<article class="product-card" data-open="${p.id}" tabindex="0" role="button" aria-label="View ${esc(p.name)}"><div class="product-visual">${disc(p) ? `<span class="badge">${disc(p)}% OFF</span>` : ""}${img(p, 0)}</div><div class="product-meta"><h3>${esc(p.name)}</h3><p class="product-subtitle">${esc(p.description)}</p>${priceHTML(p)}<div class="card-actions"><button class="button button-light" data-open="${p.id}">VIEW PRODUCT</button><button class="button button-dark" data-add="${p.id}" ${p.stockStatus === "out" ? "disabled" : ""}>${p.stockStatus === "out" ? "OUT OF STOCK" : "ADD TO CART"}</button></div></div></article>`).join("") : `<p class="empty">No products match your search.</p>`;
+=======
+  $("#grid").innerHTML = l.length ? l.map(p => `<article class="product-card" data-open="${p.id}" tabindex="0" role="button" aria-label="View ${esc(p.name)}"><div class="product-visual"><span class="product-tag">${esc(p.category).toUpperCase()}</span>${disc(p) ? `<span class="badge">${disc(p)}% OFF</span>` : ""}${img(p, 0)}</div><div class="product-meta"><h3>${esc(p.name)}</h3><p class="product-subtitle">${esc(p.description)}</p>${priceHTML(p)}<div class="card-actions"><button class="button button-light" data-open="${p.id}">VIEW PRODUCT</button><button class="button button-dark" data-add="${p.id}" ${p.stockStatus === "out" ? "disabled" : ""}>${p.stockStatus === "out" ? "OUT OF STOCK" : "ADD TO CART"}</button></div></div></article>`).join("") : `<p class="empty">No products match your search.</p>`;
+>>>>>>> 6992e57d9bff8c7c65afbcecf303ddc5ed47bb84
   renderChips();
 }
 
@@ -335,6 +423,7 @@ function drawProduct() {
 }
 function go(i) { const n = cur.images.length; idx = (i + n) % n; const s = $("#stage img"); s.style.opacity = 0; setTimeout(() => { drawProduct(); }, 150); }
 
+<<<<<<< HEAD
 /* ---------- Checkout: Razorpay (online) + Cash on Delivery ---------- */
 const codOn = () => CONFIG.codFee > 0;
 const totalFor = m => subtotal() + (m === "cod" ? CONFIG.codFee : 0);
@@ -345,6 +434,9 @@ const sumHTML = m => `<h2>Order summary</h2>${cart.map(c => { const p = get(c.id
   <div class="line total" style="margin-top:6px;border-top:1px solid var(--be);padding-top:12px"><span>Total</span><span>${money(totalFor(m))}</span></div>
   <p class="co-note">${m === "cod" ? "Pay in cash (or UPI) to the delivery partner when your order arrives." : "UPI, cards, netbanking, wallets, EMI &amp; Pay Later are available on the secure Razorpay page."}</p>`;
 
+=======
+/* ---------- Checkout (demo / order enquiry) ---------- */
+>>>>>>> 6992e57d9bff8c7c65afbcecf303ddc5ed47bb84
 function openCheckout() {
   if (!cart.length) return;
   $("#cbox").innerHTML = `<button class="close" data-close aria-label="Close">×</button>
@@ -354,6 +446,7 @@ function openCheckout() {
     <label>Delivery address<textarea name="addr" rows="2" required autocomplete="street-address"></textarea></label>
     <div class="two"><label>City<input name="city" required></label><label>State<input name="state" required></label></div>
     <label>PIN code<input name="pin" required inputmode="numeric" pattern="[0-9]{6}" maxlength="6" autocomplete="postal-code"></label>
+<<<<<<< HEAD
     <div class="pay-title">PAYMENT METHOD</div>
     <div class="pay-opts">
       <label class="pay-opt"><input type="radio" name="pay" value="online" checked><span><b>Pay online</b><small>UPI · Credit/Debit cards · Netbanking · Wallets · EMI · Pay Later</small></span></label>
@@ -419,6 +512,19 @@ async function placeCheckout(d) {
 function demoCheckout(d, method) {
   const lines = cart.map(c => `- ${get(c.id).name} x ${c.qty} = ${money(get(c.id).price * c.qty)}`).join("\n");
   const body = `ORDER ENQUIRY\n\n${lines}\n\nSubtotal: ${money(subtotal())}${method === "cod" ? `\nCOD fee: ${money(CONFIG.codFee)}` : ""}\nTotal: ${money(totalFor(method))}\nPayment: ${method === "cod" ? "Cash on Delivery" : "Online"}\n\nName: ${d.name}\nMobile: ${d.phone}\nEmail: ${d.email}\nAddress: ${d.addr}, ${d.city}, ${d.state} - ${d.pin}`;
+=======
+    <p class="co-note" id="cerr" style="color:#a33"></p>
+    <button class="button button-dark" type="submit">PLACE ORDER</button>
+    <p class="co-note">Demo checkout: no payment is taken. Placing the order opens an order-enquiry email to ${esc(CONFIG.orderEmail)}. Online payment (e.g. Razorpay) needs a backend to create orders — see <code>placeCheckout()</code>.</p></form>
+  <div class="co-sum"><h2>Order summary</h2>${cart.map(c => { const p = get(c.id); return `<div class="line"><span>${esc(p.name)} × ${c.qty}</span><span>${money(p.price * c.qty)}</span></div>`; }).join("")}<div class="line total" style="margin-top:10px;border-top:1px solid var(--be);padding-top:12px"><span>Total</span><span>${money(subtotal())}</span></div></div>`;
+  openLayer($("#cm"));
+}
+function placeCheckout(d) {
+  // FRONTEND-ONLY DEMO. For Razorpay: POST cart + customer to your server, create an order there,
+  // then open Razorpay Checkout with CONFIG.razorpayKey and the returned order_id; verify the signature server-side.
+  const lines = cart.map(c => `- ${get(c.id).name} x ${c.qty} = ${money(get(c.id).price * c.qty)}`).join("\n");
+  const body = `ORDER ENQUIRY\n\n${lines}\n\nTotal: ${money(subtotal())}\n\nName: ${d.name}\nMobile: ${d.phone}\nEmail: ${d.email}\nAddress: ${d.addr}, ${d.city}, ${d.state} - ${d.pin}`;
+>>>>>>> 6992e57d9bff8c7c65afbcecf303ddc5ed47bb84
   location.href = `mailto:${CONFIG.orderEmail}?subject=${encodeURIComponent("Order enquiry — Silver Pharma")}&body=${encodeURIComponent(body)}`;
   $("#cbox").innerHTML = `<button class="close" data-close aria-label="Close">×</button><div style="padding:50px 36px;grid-column:1/-1"><h2>Order enquiry prepared</h2><p class="co-note" style="margin:12px 0 20px">Your email app should have opened with your order details. Please send it to complete the enquiry. No payment has been taken and the order is not confirmed until we reply.</p><button class="button button-dark" data-close>CLOSE</button></div>`;
 }
@@ -470,6 +576,23 @@ nav.addEventListener("click", e => { if (e.target.tagName === "A") menu(false); 
 $("#year").textContent = new Date().getFullYear();
 renderGrid(); renderCart();
 
+<<<<<<< HEAD
+=======
+/* ---------- Hero video: behaves like an ambient animation ---------- */
+(function () {
+  const v = $("#heroVideo"), dust = $("#dust");
+  if (dust) dust.innerHTML = Array.from({ length: 16 }, () => `<i style="left:${Math.random() * 100}%;--s:${(3 + Math.random() * 7).toFixed(1)}px;--d:${(9 + Math.random() * 10).toFixed(1)}s;--l:${(-Math.random() * 16).toFixed(1)}s;--x:${((Math.random() - .5) * 120).toFixed(0)}px"></i>`).join("");
+  if (!v) return;
+  v.muted = true; v.defaultMuted = true; v.playbackRate = 1;
+  const play = () => v.play().catch(() => {});
+  play();
+  ["touchstart", "click", "scroll"].forEach(ev => addEventListener(ev, play, { once: true, passive: true }));
+  document.addEventListener("visibilitychange", () => document.hidden ? v.pause() : play());
+  if ("IntersectionObserver" in window) new IntersectionObserver(([e]) => e.isIntersecting ? play() : v.pause(), { threshold: .05 }).observe(v);
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) v.pause();
+})();
+
+>>>>>>> 6992e57d9bff8c7c65afbcecf303ddc5ed47bb84
 /* ---------- WhatsApp contact panel ---------- */
 (function () {
   const wm = $("#wm"), num = (CONFIG.whatsapp || "").replace(/\D/g, ""), tel = (CONFIG.phone || "").trim();
