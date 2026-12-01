@@ -1,0 +1,2 @@
+Place your Mokoto font file here, named Mokoto.woff2 (best), Mokoto.woff, Mokoto.ttf or Mokoto.otf.
+The site will pick it up automatically.
